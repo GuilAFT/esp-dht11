@@ -1,0 +1,5 @@
+version: "1.0.0"
+description: Non-blocking DHT11 driver for ESP-IDF using the RMT peripheral
+url: https://github.com/GuilAFT/esp-dht11
+dependencies:
+  idf: ">=5.3"
